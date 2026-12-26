@@ -1,0 +1,25 @@
+# build artifacts
+poc/apk/out/
+*.ks
+*.apk
+*.o
+*.so
+*.ko
+*.i64
+
+# compiled PoC binaries (push source only)
+poc/v3d/credpatch
+poc/v3d/tfuread
+poc/v3d/tfuwrite
+poc/v3d/wrapmap
+poc/smc/smccall
+poc/mmio/regtool
+research/sagepoke
+research/ssdinject
+research/arbprobe
+
+# device-unique dumps / personal data (never commit)
+*otp_dump*
+*otpkey_dump*
+*bmrc_dump*
+*.local
