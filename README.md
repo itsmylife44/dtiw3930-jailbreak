@@ -16,6 +16,8 @@ are included.
 > circumvention. The DRM/secure-world path is exactly where this research is
 > *walled* (see [docs/04-sage-avb-wall.md](docs/04-sage-avb-wall.md)).
 
+**Discussion:** [XDA thread](https://xdaforums.com/t/dtiw3930-tim-vision-box-broadcom-bcm72180-unprivileged-app-kernel-r-w-via-v3d-gpu-dma-root-untethered-persistence-bootloader-still-avb-lock.4815080/)
+
 ---
 
 ## What works
